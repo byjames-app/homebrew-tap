@@ -1,13 +1,13 @@
 cask "grabout" do
   version "1.0.0"
-  sha256 "1689c17d285505a1f76d5d1ce8a073e2ba0c22b69f3e472800f3392d8a9775c0"
+  sha256 "214cb54c5f7730848a4cb66816fe15e7d8a05383d1cfe8fa1bb75e111137a754"
 
   url "https://byjames.app/downloads/GrabOut-#{version}-arm64.dmg"
   name "GrabOut"
   desc "Free native macOS capture, pinning, scrolling screenshot, and offline OCR"
   homepage "https://byjames.app/grabout/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "GrabOut.app"

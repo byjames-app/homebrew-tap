@@ -7,7 +7,7 @@ cask "whatsnow" do
   desc "Native macOS notch command center for CLI agents, builds, and local dev servers"
   homepage "https://byjames.app/whatsnow/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "WhatsNow.app"
