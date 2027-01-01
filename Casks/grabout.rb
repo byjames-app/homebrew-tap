@@ -1,6 +1,6 @@
 cask "grabout" do
   version "1.0.0"
-  sha256 "4f6287df35cde22fddae5f995783e3e738f0d5b9bd38376067c634ba7d37da82"
+  sha256 "cc6c96b6303fea90fa9c871e2a6998e7f433a54d6c69f3db24d540d2b2f45fa1"
 
   url "https://byjames.app/downloads/GrabOut-#{version}-arm64.dmg"
   name "GrabOut"
