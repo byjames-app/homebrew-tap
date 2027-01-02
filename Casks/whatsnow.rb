@@ -1,6 +1,6 @@
 cask "whatsnow" do
   version "1.0.0"
-  sha256 "7a4038c25912c91afdd2bac7f8652b3b33ef657728f9651426c4151af472b188"
+  sha256 "2970e2afaa7221fa9aa2c093a40d5ca458ac479285631dbfbb3299c233f35cc1"
 
   url "https://byjames.app/downloads/WhatsNow-#{version}-arm64.dmg"
   name "What's Now"
